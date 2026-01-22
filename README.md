@@ -1,7 +1,7 @@
 ## 🎬 Watch Me Build This Lab!
 https://www.loom.com/share/e7730005a6ce45beb8667c895e77699b
 
-# 🔒 Restrict Control Panel Access Using Group Policy
+# 🔒 Restrict Control Panel Access Using Group Policy Management 
 
 ## 🎯 Objective
 This lab documents the process of restricting unauthorized users from accessing the **Control Panel and PC settings** using **Group Policy Management** in an **Active Directory** environment. The goal is to demonstrate how Group Policy can be used to enforce user-level security controls.
